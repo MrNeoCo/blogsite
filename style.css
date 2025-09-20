@@ -1,0 +1,62 @@
+* {
+  font-family: 'bahnschrift';
+  text-align: justify;
+}
+
+#sec1 {
+  background-color: aliceblue;
+  box-shadow: 1px 1px 2px #000000b5;
+}
+
+#main {
+  padding-top: 20px;
+  padding-left: 10px;
+  font-weight: 700;
+}
+
+h1 {
+  padding-left: 10px;
+  font-weight: 700;
+}
+
+#nav {
+  background-color: rgb(38, 158, 228);
+  color: #ffffff;
+  padding: 20px;
+  text-align: center;
+}
+
+a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 900;
+}
+
+#sec2 {
+  background-color: #dbe8f5ed;
+  box-shadow: 1px 1px 2px #000000b5;
+  padding: 10px;
+}
+
+img {
+  width: 40%;
+  margin-left: 25%;
+
+}
+
+#sec3 {
+  background-color: #cdeae3;
+  box-shadow: 1px 1px 2px #000000b5;
+  padding: 10px;
+}
+
+a {
+  padding-bottom: 20px;
+}
+
+#footer {
+  padding: 20px;
+  background-color: #565656;
+  color: #ffffff;
+  text-align: center;
+}
